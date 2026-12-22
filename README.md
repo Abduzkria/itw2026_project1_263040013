@@ -15,8 +15,6 @@ Mengembangkan situs web portofolio pribadi dengan desain modern dan responsif ya
 ## 🤖 AI Log
 | Tanggal | Tool | Untuk apa | Yang saya ambil |
 | :--- | :--- | :--- | :--- |
-| 2026-12-09 | Gemini | Diskusi struktur CSS nesting `.bio-box` | Saran pengelompokan selector agar tidak duplikasi, tetapi tidak jadi diterapkan |
-| 2026-12-10 | Gemini | Cara mengganti teks singkat menjadi ikon SVG di `.skill-badge` | Snippet tag `<img>` dan CSS ukuran ikon, saya sesuaikan dan pahami |
 
 ## 🏆 Bonus yang diklaim
 - Dark mode: `css/style.css`
