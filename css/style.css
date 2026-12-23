@@ -178,4 +178,11 @@ footer {
   #projects {
     grid-template-columns: 1fr;
   }
+
+  .contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    color: #982e2e;
+  }
 }
