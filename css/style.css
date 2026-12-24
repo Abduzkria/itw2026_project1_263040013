@@ -19,7 +19,7 @@ body {
 
 h1,
 h2 {
-  font-family: "Open Sans", serif;
+  font-family: "Open Sans", sans-serif;
   line-height: 1.2;
 }
 
@@ -141,6 +141,73 @@ section {
   border-radius: 12px;
 }
 
+#projects a {
+  color: #362c81;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+#projects a:hover {
+  text-decoration: underline;
+}
+
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  list-style: none;
+  margin-bottom: 32px;
+}
+
+.contact-list a {
+  color: #ffd166;
+  text-decoration: none;
+  margin-left: 8px;
+}
+
+.contact-list a:hover {
+  text-decoration: underline;
+}
+
+.contact-form {
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #f1effc;
+  color: #282063;
+  font-family: "Open Sans", sans-serif;
+  font-size: 16px;
+}
+
+.btn-submit {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ffd166;
+  color: #282063;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  background-color: #fff;
+}
+
 footer {
   padding: 24px 8%;
   background-color: #282063;
@@ -177,12 +244,5 @@ footer {
 
   #projects {
     grid-template-columns: 1fr;
-  }
-
-  .contact-list {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-    color: #982e2e;
   }
 }
