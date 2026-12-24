@@ -160,7 +160,19 @@ section {
   text-decoration: underline;
 }
 
+#contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto 1fr;
+  gap: 0 32px;
+}
+
+#contact > h2 {
+  align-self: baseline;
+}
+
 .contact-list {
+  grid-column: 1;
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -179,10 +191,19 @@ section {
 }
 
 .contact-form {
+  width: 100%;
   max-width: 450px;
+  grid-area: 1 / 2 / span 2;
+  align-self: baseline;
+  justify-self: end;
   display: flex;
   flex-direction: column;
   gap: 16px;
+}
+
+.contact-form h2 {
+  font-size: 24px;
+  margin-bottom: 0;
 }
 
 .form-group {
@@ -251,7 +272,13 @@ footer {
     font-size: 44px;
   }
 
-  #projects {
+  #projects,
+  #contact {
     grid-template-columns: 1fr;
+  }
+
+  .contact-form {
+    grid-area: auto;
+    justify-self: start;
   }
 }

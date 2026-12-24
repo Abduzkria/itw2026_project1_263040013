@@ -15,8 +15,8 @@ Mengembangkan situs web portofolio pribadi dengan desain modern dan responsif ya
 - 2 Foto Projects saya SS sendiri dari roblox.com
 ## 🤖 AI Log
 | Tanggal | Tool | Untuk apa | Yang saya ambil |
-| :24 | :Gemini | :Generate logo tiap skill | :6 Foto logo |
-| :24 | :Claude | :Saya struggle dan kurang ngerti bagian Logo skills dan meminta bantuan claude | :Code |
+| :24/12/2026 | :Gemini | :Generate logo tiap skill | :6 Foto logo |
+| :24/25/2026 | :Claude | :Saya struggle dan kurang ngerti bagian Logo skills dan meminta bantuan claude | :Code |
 
 ## 🏆 Bonus yang diklaim
 - Dark mode: `css/style.css`
