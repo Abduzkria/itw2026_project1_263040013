@@ -2,7 +2,7 @@
 - Nama : Abdu Zakaria Ilham
 - NIM : 263040013
 - Kelas : A
-- Live : https://abdzkria.github.io/itw2026_project1_263040013/
+- Live : https://abduzkria.github.io/itw2026_project1_263040013/
 
 ## 💬 Deskripsi
 Mengembangkan situs web portofolio pribadi dengan desain modern dan responsif yang berfokus pada pengalaman pengguna untuk menampilkan profil, keterampilan, dan proyek yang telah diselesaikan.
