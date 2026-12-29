@@ -124,6 +124,7 @@ section {
   color: #282063;
   font-weight: 700;
   border-radius: 8px;
+  flex-wrap: wrap;
 }
 
 .skill-logo {
